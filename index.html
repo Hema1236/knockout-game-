@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knockout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="flash-overlay"></div>
+  <canvas id="particle-canvas"></canvas>
+
+  <div class="game-container">
+    <h1 class="title">KNOCKOUT</h1>
+
+    <div id="hit-counter">KOs: <span id="count">0</span></div>
+    <div id="combo-display"></div>
+
+    <div class="button-wrap">
+      <button id="knockout-btn" aria-label="Knockout punch button">
+        <span class="btn-label">HIT</span>
+      </button>
+    </div>
+
+    <div id="color-palette">
+      <span class="palette-label">COLOR</span>
+      <div class="swatches">
+        <button class="swatch selected" data-color="#E53935" style="background:#E53935" title="Fiery Red"></button>
+        <button class="swatch" data-color="#F4511E" style="background:#F4511E" title="Knockout Orange"></button>
+        <button class="swatch" data-color="#7B1FA2" style="background:#7B1FA2" title="Royal Purple"></button>
+        <button class="swatch" data-color="#1565C0" style="background:#1565C0" title="Midnight Blue"></button>
+        <button class="swatch" data-color="#2E7D32" style="background:#2E7D32" title="Venom Green"></button>
+        <button class="swatch" data-color="#F9A825" style="background:#F9A825" title="Golden Punch"></button>
+        <button class="swatch" data-color="#212121" style="background:#212121" title="Obsidian"></button>
+        <button class="swatch" data-color="#E91E63" style="background:#E91E63" title="Hot Pink"></button>
+        <label class="swatch custom-swatch" title="Custom color">
+          <span class="custom-icon">+</span>
+          <input type="color" id="custom-color" value="#E53935">
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
